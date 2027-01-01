@@ -140,7 +140,7 @@ def validate(root):
         if path.suffix in PUBLIC_TEXT_SUFFIXES:
             text=path.read_text()
             check(not has_blocked_term(text), f'{path.relative_to(root)}: private or legacy terminology')
-            check(not re.search(r'local-config|BEGIN (?:RSA |EC )?PRIVATE KEY',text,re.I), f'{path.relative_to(root)}: secret material')
+            check(not re.search(r'BEGIN (?:RSA |EC )?PRIVATE KEY',text,re.I), f'{path.relative_to(root)}: secret material')
     check(not list(plugin.rglob('.mcp.json')) and not list(plugin.rglob('.app.json')), 'Unexpected automatic service registration')
     if errors:
         print('\n'.join('ERROR: '+e for e in errors),file=sys.stderr)

@@ -1,6 +1,5 @@
 # EveryInfra Research — Verificación con varias fuentes y lagunas de evidencia a la vista
 
-<!-- SPEC-banner -->
 <p align="center"><img alt="EveryInfra Research — Verificación con varias fuentes y lagunas de evidencia a la vista" src="assets/banner-es.jpg" width="100%"></p>
 
 <p align="center">

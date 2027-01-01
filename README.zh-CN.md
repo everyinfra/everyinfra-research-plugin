@@ -1,6 +1,5 @@
 # EveryInfra Research：多源事实核查
 
-<!-- SPEC-banner -->
 <p align="center"><img alt="EveryInfra Research：多源事实核查，证据缺口写明" src="assets/banner-zh.jpg" width="100%"></p>
 
 <p align="center">

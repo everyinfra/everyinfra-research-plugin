@@ -1,6 +1,5 @@
 # EveryInfra Research — Multi-source fact checking with explicit evidence gaps
 
-<!-- SPEC-banner -->
 <p align="center"><img alt="EveryInfra Research — Multi-source fact checking with explicit evidence gaps" src="assets/banner-en.jpg" width="100%"></p>
 
 <p align="center">
